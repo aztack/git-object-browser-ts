@@ -1,0 +1,1 @@
+import './git-object-browser/main';
